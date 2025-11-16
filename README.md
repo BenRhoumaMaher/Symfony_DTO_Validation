@@ -290,4 +290,3 @@ src/
 * Symfony 6.4+
 * Doctrine ORM
 * Symfony Validator component
-```
